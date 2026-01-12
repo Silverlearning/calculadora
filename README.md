@@ -1,23 +1,13 @@
-# Calculadora Web
+# Web Calculator
 
-Este projeto é uma calculadora simples, desenvolvida para praticar conceitos de **HTML**, **CSS** e **JavaScript**.
+This project is a simple calculator, developed to practice concepts of **HTML**, **CSS**, and **JavaScript**.
 
-## Funcionalidades
-- Operações básicas de matemática: adição, subtração, multiplicação e divisão
-- Interface amigável e fácil de usar
-- Design responsivo para dispositivos móveis
+## Features
+- Basic mathematical operations: addition, subtraction, multiplication, and division
+- User-friendly and easy-to-use interface
+- Responsive design for mobile devices
 
-## Tecnologias Utilizadas
-- **HTML5**: estrutura da página
-- **CSS3**: estilização da interface
-- **JavaScript**: lógica e funcionamento da calculadora
-
-## Como Rodar o Projeto
-Para rodar este projeto localmente:
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/PabloG-7/calculadora-pablo.git
-
-## Acesse o Projeto
-
-[Calculadora Pablo - Clique aqui para acessar](https://pablog-7.github.io/calculadora-pablo/)
+## Technologies Used
+- **HTML5**: page structure
+- **CSS3**: interface styling
+- **JavaScript**: calculator logic and functionality
